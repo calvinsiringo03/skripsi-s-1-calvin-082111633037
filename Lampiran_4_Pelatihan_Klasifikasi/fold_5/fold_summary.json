@@ -1,0 +1,18 @@
+{
+  "fold": 5,
+  "duration_minutes": 207.84,
+  "stage1_lp": {
+    "best_epoch": 10,
+    "best_val_macro_f1": 0.9772471189498901,
+    "best_val_accuracy": 0.9743499755859375,
+    "best_val_loss": 0.09125719964504242,
+    "train_macro_f1_at_best": 0.9713855981826782
+  },
+  "stage2_ft": {
+    "best_epoch": 10,
+    "best_val_macro_f1": 0.9827845096588135,
+    "best_val_accuracy": 0.9808499813079834,
+    "best_val_loss": 0.06907962262630463,
+    "train_macro_f1_at_best": 0.977868914604187
+  }
+}
