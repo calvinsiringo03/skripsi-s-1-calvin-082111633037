@@ -138,4 +138,4 @@ xychart-beta
 
 ### Lintas-Domain (Kather-16)
 
-![Confusion Matrix Cross-Domain](./04_consistency_loss/lambda_15_best/cm_fold1_kather_16.png)
+![Confusion Matrix Cross-Domain](./04_consistency_loss/lambda_15_best/fold_1/cm_kather_16.png)
