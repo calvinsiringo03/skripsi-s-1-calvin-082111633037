@@ -1,0 +1,90 @@
+{
+  "experiment": "macenko",
+  "method": "Macenko Stain Normalization",
+  "architecture": "convnextv2_tiny",
+  "fold": 1,
+  "crc_macenko_in_domain": {
+    "weighted_accuracy": 0.9426183844011142,
+    "macro_f1": 0.9445153096865136,
+    "total_support": 7180,
+    "per_class": {
+      "TUM": {
+        "accuracy": 0.9529602595296026,
+        "f1_score": 0.9714758164530798,
+        "support": 1233
+      },
+      "STR": {
+        "accuracy": 0.9605133267522211,
+        "f1_score": 0.9633663366336633,
+        "support": 1013
+      },
+      "LYM": {
+        "accuracy": 0.9037854889589906,
+        "f1_score": 0.9416598192276089,
+        "support": 634
+      },
+      "DEB": {
+        "accuracy": 0.8995633187772926,
+        "f1_score": 0.8895286074127384,
+        "support": 1374
+      },
+      "ADI": {
+        "accuracy": 0.9289985052316891,
+        "f1_score": 0.9543186180422265,
+        "support": 1338
+      },
+      "BACK": {
+        "accuracy": 0.987012987012987,
+        "f1_score": 0.9325153374233128,
+        "support": 847
+      },
+      "NORM": {
+        "accuracy": 0.9878542510121457,
+        "f1_score": 0.9587426326129665,
+        "support": 741
+      }
+    }
+  },
+  "kather_macenko_cross_domain": {
+    "weighted_accuracy": 0.8477714285714286,
+    "macro_f1": 0.8457606424767871,
+    "total_support": 4375,
+    "per_class": {
+      "TUM": {
+        "accuracy": 0.928,
+        "f1_score": 0.9415584415584416,
+        "support": 625
+      },
+      "STR": {
+        "accuracy": 0.9296,
+        "f1_score": 0.7715803452855245,
+        "support": 625
+      },
+      "LYM": {
+        "accuracy": 0.664,
+        "f1_score": 0.7859848484848485,
+        "support": 625
+      },
+      "DEB": {
+        "accuracy": 0.6576,
+        "f1_score": 0.7197898423817863,
+        "support": 625
+      },
+      "ADI": {
+        "accuracy": 0.76,
+        "f1_score": 0.8550855085508551,
+        "support": 625
+      },
+      "BACK": {
+        "accuracy": 0.9984,
+        "f1_score": 0.9023861171366594,
+        "support": 625
+      },
+      "NORM": {
+        "accuracy": 0.9968,
+        "f1_score": 0.943939393939394,
+        "support": 625
+      }
+    }
+  }
+}
