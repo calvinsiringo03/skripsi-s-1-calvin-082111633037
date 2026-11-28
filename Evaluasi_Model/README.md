@@ -134,7 +134,7 @@ xychart-beta
 
 ### In-Domain (CRC-VAL)
 
-![Confusion Matrix In-Domain](./04_consistency_loss/lambda_15_best/cm_fold1_crc_val.png)
+![Confusion Matrix In-Domain](./04_consistency_loss/lambda_15_best/fold_1/cm_crc_val.png)
 
 ### Lintas-Domain (Kather-16)
 
