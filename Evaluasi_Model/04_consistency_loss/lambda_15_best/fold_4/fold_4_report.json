@@ -1,0 +1,88 @@
+{
+  "experiment": "lambda15",
+  "fold": 4,
+  "crc_val_in_domain": {
+    "weighted_accuracy": 0.95974930362117,
+    "macro_f1": 0.9602367759326861,
+    "total_support": 7180,
+    "per_class": {
+      "TUM": {
+        "accuracy": 0.9310624493106245,
+        "f1_score": 0.9606694560669456,
+        "support": 1233
+      },
+      "STR": {
+        "accuracy": 0.9782823297137216,
+        "f1_score": 0.9649464459591042,
+        "support": 1013
+      },
+      "LYM": {
+        "accuracy": 0.9037854889589906,
+        "f1_score": 0.943986820428336,
+        "support": 634
+      },
+      "DEB": {
+        "accuracy": 0.9716157205240175,
+        "f1_score": 0.9342197340797761,
+        "support": 1374
+      },
+      "ADI": {
+        "accuracy": 0.953662182361734,
+        "f1_score": 0.973302822273074,
+        "support": 1338
+      },
+      "BACK": {
+        "accuracy": 0.9905548996458088,
+        "f1_score": 0.9940758293838863,
+        "support": 847
+      },
+      "NORM": {
+        "accuracy": 0.9838056680161943,
+        "f1_score": 0.9504563233376793,
+        "support": 741
+      }
+    }
+  },
+  "kather_16_cross_domain": {
+    "weighted_accuracy": 0.8893714285714286,
+    "macro_f1": 0.8889429165710961,
+    "total_support": 4375,
+    "per_class": {
+      "TUM": {
+        "accuracy": 0.9728,
+        "f1_score": 0.9704708699122107,
+        "support": 625
+      },
+      "STR": {
+        "accuracy": 0.9504,
+        "f1_score": 0.7764705882352941,
+        "support": 625
+      },
+      "LYM": {
+        "accuracy": 0.7216,
+        "f1_score": 0.8367346938775511,
+        "support": 625
+      },
+      "DEB": {
+        "accuracy": 0.656,
+        "f1_score": 0.7543698252069917,
+        "support": 625
+      },
+      "ADI": {
+        "accuracy": 0.9296,
+        "f1_score": 0.9563786008230453,
+        "support": 625
+      },
+      "BACK": {
+        "accuracy": 0.9984,
+        "f1_score": 0.9704510108864697,
+        "support": 625
+      },
+      "NORM": {
+        "accuracy": 0.9968,
+        "f1_score": 0.9577248270561107,
+        "support": 625
+      }
+    }
+  }
+}
