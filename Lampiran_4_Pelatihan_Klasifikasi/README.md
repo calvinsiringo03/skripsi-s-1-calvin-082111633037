@@ -1,13 +1,13 @@
 # Lampiran 4: Pelatihan Model Klasifikasi (Stratified 5-Fold Cross-Validation)
 
-Direktori ini memuat kode program dan riwayat pelatihan model klasifikasi tujuh kelas jaringan kanker kolorektal menggunakan arsitektur **ConvNeXt V2-Tiny** berinisialisasi bobot **SSL MoCoV2** (`convnext_v2_tiny_ssl.pth`), skema _shared-weights_ **Siamese Network**, augmentasi warna **RandStainNA**, serta regularisasi **Normalized Feature Consistency Loss** ($\mathcal{L}_{cons}$) pada bobot optimal $\lambda = 1,5$. Pelatihan dieksekusi melalui tahapan _Linear Probing_ (Stage 1) dan _Full Fine-Tuning_ (Stage 2) pada 100.000 citra **NCT-CRC** menggunakan skema **Stratified 5-Fold Cross-Validation** ($K = 5$, `random_state = 42`).
+Direktori ini memuat kode program dan riwayat pelatihan model klasifikasi tujuh kelas jaringan kanker kolorektal menggunakan arsitektur **ConvNeXt V2-Tiny** berinisialisasi bobot **SSL MoCoV2** (`convnext_v2_tiny_ssl.pth`), skema _shared-weights_ **Siamese Network**, augmentasi warna **RandStainNA**, serta regularisasi **Normalized Feature Consistency Loss** ($`\mathcal{L}_{cons}`$) pada bobot optimal $\lambda = 1,5$. Pelatihan dieksekusi melalui tahapan _Linear Probing_ (Stage 1) dan _Full Fine-Tuning_ (Stage 2) pada 100.000 citra **NCT-CRC** menggunakan skema **Stratified 5-Fold Cross-Validation** ($K = 5$, `random_state = 42`).
 
 ## Daftar Berkas
 
-1. [`train_classification_siamese.py`](./train_classification_siamese.py): Skrip utama pelatihan dua tahap (_Automated Two-Stage LP-FT_) berbasis Stratified 5-Fold Cross-Validation dengan transformasi spasial sinkron (`torch.cat` dan `torch.split`), _Dual Cross-Entropy Loss_ ($\mathcal{L}_{CE}$), dan _Normalized Feature Consistency Loss_ ($\mathcal{L}_{cons}$).
+1. [`train_classification_siamese.py`](./train_classification_siamese.py): Skrip utama pelatihan dua tahap (_Automated Two-Stage LP-FT_) berbasis Stratified 5-Fold Cross-Validation dengan transformasi spasial sinkron (`torch.cat` dan `torch.split`), _Dual Cross-Entropy Loss_ ($`\mathcal{L}_{CE}`$), dan _Normalized Feature Consistency Loss_ ($`\mathcal{L}_{cons}`$).
 2. [`kfold_summary.csv`](./kfold_summary.csv): Rekapitulasi capaian validasi terbaik (Epoch, Akurasi, Macro F1-Score, dan Loss) untuk seluruh lima _fold_ beserta nilai rata-rata dan standar deviasi.
 3. [`history/`](./history/): Log riwayat pelatihan dan validasi per _epoch_ pada tahap _Linear Probing_ (`stage1_lp_history.csv`) dan _Full Fine-Tuning_ (`stage2_ft_history.csv`) untuk Fold 1 hingga Fold 5.
-4. [`plot_training_curves.py`](./plot_training_curves.py): Skrip visualisasi kurva dinamika fungsi _loss_ ($\mathcal{L}_{total}, \mathcal{L}_{CE}, \mathcal{L}_{cons}$) dan progres _Macro F1-Score_ lintas tahap.
+4. [`plot_training_curves.py`](./plot_training_curves.py): Skrip visualisasi kurva dinamika fungsi _loss_ ($`\mathcal{L}_{total}, \mathcal{L}_{CE}, \mathcal{L}_{cons}`$) dan progres _Macro F1-Score_ lintas tahap.
 
 ## Ringkasan Konfigurasi Pelatihan
 
