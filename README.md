@@ -11,12 +11,12 @@
 **Repositori Resmi Kode Program, Konfigurasi, dan Keluaran Eksperimen Skripsi**  
 Program Studi S-1 Sistem Informasi, Fakultas Sains dan Teknologi, Universitas Airlangga (2026)
 
-[Ringkasan](#-ringkasan-penelitian) •
-[Alur Metodologi](#-alur-metodologi) •
-[Hasil Utama](#-sorotan-hasil-utama) •
-[Struktur Direktori](#-struktur-direktori-repositori) •
-[Dataset](#-dataset-dan-lingkungan-komputasi) •
-[Identitas](#-identitas-peneliti)
+[Ringkasan](#ringkasan-penelitian) •
+[Alur Metodologi](#alur-metodologi) •
+[Hasil Utama](#sorotan-hasil-utama) •
+[Struktur Direktori](#struktur-direktori-repositori) •
+[Dataset](#dataset-dan-lingkungan-komputasi) •
+[Identitas](#identitas-peneliti)
 
 </div>
 
@@ -30,7 +30,7 @@ Penelitian ini mengembangkan strategi ***Domain Generalization*** tanpa normalis
 
 1. **Self-Supervised Pre-Training (MoCoV2):** Mempelajari representasi morfologi dasar jaringan dari **402.205 *patch* tanpa label** hasil ekstraksi 50 *Whole Slide Image* (WSI) TCGA menggunakan *contrastive learning* dan *InfoNCE Loss*.
 2. **Stain Augmentation (RandStainNA):** Memperkaya variasi pewarnaan data latih secara realistis berdasarkan parameter statistik ruang warna LAB untuk melatih fitur yang invarian terhadap pewarnaan.
-3. **Normalized Feature Consistency Loss ($\mathcal{L}_{cons}$):** Mengunci keselarasan arah vektor fitur antara citra asli dan citra teraugmentasi warna pada skema *shared-weights* **Siamese Network** berbasis *L2-normalization* dan *cosine distance* ($\mathcal{L}_{total} = \mathcal{L}_{CE} + \lambda\mathcal{L}_{cons}$, optimal pada $\lambda = 1,5$).
+3. **Normalized Feature Consistency Loss ($`\mathcal{L}_{cons}`$):** Mengunci keselarasan arah vektor fitur antara citra asli dan citra teraugmentasi warna pada skema *shared-weights* **Siamese Network** berbasis *L2-normalization* dan *cosine distance* ($`\mathcal{L}_{total} = \mathcal{L}_{CE} + \lambda\mathcal{L}_{cons}`$, optimal pada $\lambda = 1,5$).
 
 ---
 
